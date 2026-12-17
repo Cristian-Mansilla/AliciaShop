@@ -1,0 +1,8 @@
+{
+  "img": [
+    { "carrusel": 1, "url": "./assets/carrusel1.webp" },
+    { "carrusel": 2, "url": "./assets/carrusel2.webp" },
+    { "carrusel": 3, "url": "./assets/carrusel3.webp" },
+    { "carrusel": 4, "url": "./assets/carrusel4.webp" }
+  ]
+}
